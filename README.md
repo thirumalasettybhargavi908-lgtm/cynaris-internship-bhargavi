@@ -7,3 +7,7 @@ End-to-end exploratory data analysis, BI dashboarding, statistical probability a
 - **Descriptive & Probability Analysis:** Total tracked revenue is **₹695 Cr** across 6 companies (mean ₹115.83 Cr, median ₹110.00 Cr), with CLT and binomial simulations illustrating sampling behavior and risk modeling.
 - **Regression & Correlation:** Headcount vs. revenue has a Pearson correlation of **-0.6926** (Spearman **-0.7714**); simple linear regression yields **$R^2 = 0.4798$**, **MAE = ₹37.05 Cr**, and **RMSE = ₹42.69 Cr**.
 - **Deliverables:** `Week4_project_task_day5.py`, capstone notebook, `executive_summary.md`, and `capstone_executive_overview.png`.
+## Week 5: AI-Powered EDA on Indian Business Dataset
+- Built an end-to-end AI-assisted and high-performance EDA pipeline (Week5_project_task_day5.py & week5_ai_powered_eda.ipynb).
+- Benchmarked Pandas, DuckDB (in-process SQL), and Polars (lazy Rust expressions) on 100,000 rows with deterministic parity checks.
+- Automated HTML profiling and executive summary charts (week5_ai_eda_report.html, week5_ai_eda_summary.png).
