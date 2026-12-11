@@ -11,3 +11,8 @@ End-to-end exploratory data analysis, BI dashboarding, statistical probability a
 - Built an end-to-end AI-assisted and high-performance EDA pipeline (Week5_project_task_day5.py & week5_ai_powered_eda.ipynb).
 - Benchmarked Pandas, DuckDB (in-process SQL), and Polars (lazy Rust expressions) on 100,000 rows with deterministic parity checks.
 - Automated HTML profiling and executive summary charts (week5_ai_eda_report.html, week5_ai_eda_summary.png).
+
+## Week 6: NL SQL Dashboard on CRM Data (Vanna + Superset)
+- Built an end-to-end CRM NL-to-SQL and Superset executive reporting pipeline (Week6_project_task_day5.py & week6_crm_nl_sql_dashboard.ipynb) backed by SQLite (crm_business_accounts).
+- Trained Vanna on CRM schema and 5 custom domain Q&A pairs, verified 10 natural language CRM queries against manual SQL, and exposed POST /cia/sql-analyst with read-only SQL validation guards.
+- Exported the executive CRM dashboard (week6_crm_nl_sql_dashboard.png) tracking total pipeline value, weighted forecast, deal stage distribution, account tiers, and owner performance.
