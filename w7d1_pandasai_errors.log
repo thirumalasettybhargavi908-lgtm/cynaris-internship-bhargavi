@@ -1,0 +1,2 @@
+[2026-12-14 19:39:56] QUESTION: 'INIT_PANDASAI' | REASON: PandasAI import/init fallback: No module named 'dotenv'
+[2026-12-14 19:39:56] QUESTION: 'What is the average profit margin or stock price?' | REASON: Requested metric is not present in cleaned_indian_business_dataset.csv.
