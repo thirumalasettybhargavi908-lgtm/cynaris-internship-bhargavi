@@ -1,0 +1,92 @@
+{
+  "sector_revenue_bar_option": {
+    "title": {
+      "text": "Revenue by Sector (\u20b9 Cr)",
+      "left": "center"
+    },
+    "tooltip": {
+      "trigger": "axis"
+    },
+    "xAxis": {
+      "type": "category",
+      "data": [
+        "Technology",
+        "Finance",
+        "Retail",
+        "Logistics"
+      ]
+    },
+    "yAxis": {
+      "type": "value",
+      "name": "\u20b9 Cr"
+    },
+    "series": [
+      {
+        "name": "Revenue (\u20b9 Cr)",
+        "type": "bar",
+        "data": [
+          280,
+          220,
+          105,
+          90
+        ],
+        "itemStyle": {
+          "color": "#0284c7"
+        }
+      }
+    ]
+  },
+  "efficiency_scatter_option": {
+    "title": {
+      "text": "Headcount vs. Annual Revenue (\u20b9 Cr)",
+      "left": "center"
+    },
+    "tooltip": {
+      "trigger": "item"
+    },
+    "xAxis": {
+      "type": "value",
+      "name": "Employees"
+    },
+    "yAxis": {
+      "type": "value",
+      "name": "Revenue (\u20b9 Cr)"
+    },
+    "series": [
+      {
+        "name": "Companies",
+        "type": "scatter",
+        "symbolSize": 14,
+        "data": [
+          [
+            180,
+            220.0
+          ],
+          [
+            450,
+            150.0
+          ],
+          [
+            320,
+            130.0
+          ],
+          [
+            300,
+            90.0
+          ],
+          [
+            500,
+            60.0
+          ],
+          [
+            1200,
+            45.0
+          ]
+        ],
+        "itemStyle": {
+          "color": "#0f766e"
+        }
+      }
+    ]
+  }
+}

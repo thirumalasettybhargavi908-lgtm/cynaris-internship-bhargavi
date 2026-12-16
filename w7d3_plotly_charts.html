@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>W7D3 Plotly + ECharts CIA Frontend Specs</title>
+  <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 24px;">
+  <h1>W7D3 — CIA Chart Generation (Plotly)</h1>
+  <div id="bar_chart" style="width:100%;max-width:850px;height:400px;"></div>
+  <div id="pie_chart" style="width:100%;max-width:850px;height:400px;margin-top:24px;"></div>
+  <script>
+    const barSpec = {"chart_id": "cia_plotly_sector_revenue_bar", "library": "plotly", "type": "bar", "data": [{"x": ["Technology", "Finance", "Retail", "Logistics"], "y": [280, 220, 105, 90], "name": "Total Revenue (\u20b9 Cr)", "marker": {"color": "#0f766e"}}], "layout": {"title": "Total Revenue by Sector (\u20b9 Cr)", "xaxis": {"title": "Sector"}, "yaxis": {"title": "Revenue (\u20b9 Cr)"}}};
+    const pieSpec = {"chart_id": "cia_plotly_state_share_pie", "library": "plotly", "type": "pie", "data": [{"labels": ["Karnataka", "Maharashtra", "Delhi"], "values": [500, 105, 90], "hole": 0.35}], "layout": {"title": "Revenue Distribution by State"}};
+    Plotly.newPlot("bar_chart", barSpec.data, barSpec.layout);
+    Plotly.newPlot("pie_chart", pieSpec.data, pieSpec.layout);
+  </script>
+</body>
+</html>
