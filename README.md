@@ -16,3 +16,7 @@ End-to-end exploratory data analysis, BI dashboarding, statistical probability a
 - Built an end-to-end CRM NL-to-SQL and Superset executive reporting pipeline (Week6_project_task_day5.py & week6_crm_nl_sql_dashboard.ipynb) backed by SQLite (crm_business_accounts).
 - Trained Vanna on CRM schema and 5 custom domain Q&A pairs, verified 10 natural language CRM queries against manual SQL, and exposed POST /cia/sql-analyst with read-only SQL validation guards.
 - Exported the executive CRM dashboard (week6_crm_nl_sql_dashboard.png) tracking total pipeline value, weighted forecast, deal stage distribution, account tiers, and owner performance.
+
+## Week 7: CIA Data Analyst Mode — Full Feature
+- Built an end-to-end CSV upload, PandasAI query engine (with deterministic fallback), and visualization API (POST /cia/upload and POST /cia/analyze) returning both Plotly JSON and Chart.js-ready payloads.
+- Created an interactive Chart.js frontend (w7d5_cia_frontend.html) tested across 5 natural language queries on the Indian Business Dataset.
