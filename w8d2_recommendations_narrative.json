@@ -1,0 +1,17 @@
+{
+  "dataset": "cleaned_indian_business_dataset.csv",
+  "engine": "deterministic_fallback",
+  "insights_5": [
+    "Portfolio Scale: Total annual revenue across 6 tracked Indian businesses is \u20b9695.00 Cr.",
+    "Leading Company: Apex FinTech leads standalone revenue at \u20b9220.00 Cr.",
+    "Sector Concentration: Technology leads sector revenue (\u20b9280.00 Cr), followed by Finance (\u20b9220.00 Cr).",
+    "State Footprint: Karnataka accounts for the largest geographic share (\u20b9500.00 Cr).",
+    "Workforce Efficiency: Apex FinTech leads productivity at \u20b91.2222 Cr per employee with 180 staff."
+  ],
+  "executive_summary_200w": "Business Recommendations Narrative: Portfolio Scale: Total annual revenue across 6 tracked Indian businesses is \u20b9695.00 Cr. Revenue leadership is anchored by Leading Company: Apex FinTech leads standalone revenue at \u20b9220.00 Cr. Category performance shows Sector Concentration: Technology leads sector revenue (\u20b9280.00 Cr), followed by Finance (\u20b9220.00 Cr). while regional concentration remains strong as State Footprint: Karnataka accounts for the largest geographic share (\u20b9500.00 Cr). Productivity benchmarks highlight a clear operating gap: Workforce Efficiency: Apex FinTech leads productivity at \u20b91.2222 Cr per employee with 180 staff. Because headcount expansion does not automatically scale revenue, leadership should recommend three prioritized actions. First, expand enterprise account coverage in high-margin digital and financial segments across top-performing states. Second, audit high-headcount logistics and retail units for workflow automation, SKU rationalization, and pricing discipline to lift unit margins. Third, embed revenue-per-employee and regional conversion guardrails into monthly operating reviews so capital allocation stays disciplined, measurable, and resilient against sector concentration risk.",
+  "recommendations": [
+    "1. Scale High-Efficiency Segments: Double down on Finance and Technology accounts with proven unit economics.",
+    "2. Geographic Expansion & Risk Guardrails: Pair Karnataka/Maharashtra growth with secondary-state pipeline diversification.",
+    "3. Headcount & Margin Audit: Review high-employee retail/logistics operations for automation and pricing levers."
+  ]
+}
