@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>W7D5 CIA Data Analyst Mode — Full Feature</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; background: #f8fafc; color: #0f172a; }
+    .card { background: #fff; border-radius: 8px; padding: 20px; max-width: 900px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); margin-bottom: 18px; }
+    button { background: #0f766e; color: #fff; border: none; padding: 8px 14px; border-radius: 5px; cursor: pointer; margin: 4px 4px 4px 0; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>CIA Data Analyst Mode — CSV Upload + Chart.js</h1>
+    <p>Upload a CSV in the live FastAPI app or explore the 5 verified query results below:</p>
+    <div id="buttons"></div>
+    <p id="answer" style="font-weight:bold; color:#0f766e; margin-top:12px;"></p>
+  </div>
+  <div class="card">
+    <canvas id="ciaChart" height="120"></canvas>
+  </div>
+  <script>
+    const results = [{"question": "Show total revenue by sector.", "engine": "deterministic_fallback", "answer": "Top sector is Technology with \u20b9280.00 Cr in total revenue.", "plotly_json": {"data": [{"type": "bar", "x": ["Technology", "Finance", "Retail", "Logistics"], "y": [280.0, 220.0, 105.0, 90.0]}], "layout": {"title": "Total Revenue by Sector (\u20b9 Cr)"}}, "chartjs_data": {"type": "bar", "title": "Total Revenue by Sector (\u20b9 Cr)", "labels": ["Technology", "Finance", "Retail", "Logistics"], "datasets": [{"label": "Total Revenue by Sector (\u20b9 Cr)", "data": [280.0, 220.0, 105.0, 90.0], "backgroundColor": ["#0f766e", "#0284c7", "#f59e0b", "#6366f1", "#10b981", "#ec4899"]}]}}, {"question": "Show revenue share by state.", "engine": "deterministic_fallback", "answer": "Leading state is Karnataka with \u20b9500.00 Cr in revenue.", "plotly_json": {"data": [{"type": "pie", "labels": ["Karnataka", "Maharashtra", "Delhi"], "values": [500.0, 105.0, 90.0]}], "layout": {"title": "Revenue Share by State (\u20b9 Cr)"}}, "chartjs_data": {"type": "pie", "title": "Revenue Share by State (\u20b9 Cr)", "labels": ["Karnataka", "Maharashtra", "Delhi"], "datasets": [{"label": "Revenue Share by State (\u20b9 Cr)", "data": [500.0, 105.0, 90.0], "backgroundColor": ["#0f766e", "#0284c7", "#f59e0b", "#6366f1", "#10b981", "#ec4899"]}]}}, {"question": "Show total employees by sector.", "engine": "deterministic_fallback", "answer": "Retail employs the largest workforce with 1700 employees.", "plotly_json": {"data": [{"type": "bar", "x": ["Retail", "Technology", "Logistics", "Finance"], "y": [1700, 770, 300, 180]}], "layout": {"title": "Total Employees by Sector"}}, "chartjs_data": {"type": "bar", "title": "Total Employees by Sector", "labels": ["Retail", "Technology", "Logistics", "Finance"], "datasets": [{"label": "Total Employees by Sector", "data": [1700, 770, 300, 180], "backgroundColor": ["#0f766e", "#0284c7", "#f59e0b", "#6366f1", "#10b981", "#ec4899"]}]}}, {"question": "Rank companies by revenue per employee efficiency.", "engine": "deterministic_fallback", "answer": "Most efficient company is Apex FinTech at \u20b91.2222 Cr per employee.", "plotly_json": {"data": [{"type": "bar", "x": ["Apex FinTech", "DataSystems", "TechCorp India", "Ganga Logistics", "MetroRetail", "Bhaarats Retail"], "y": [1.2222, 0.4062, 0.3333, 0.3, 0.12, 0.0375]}], "layout": {"title": "Revenue per Employee by Company (\u20b9 Cr/Emp)"}}, "chartjs_data": {"type": "bar", "title": "Revenue per Employee by Company (\u20b9 Cr/Emp)", "labels": ["Apex FinTech", "DataSystems", "TechCorp India", "Ganga Logistics", "MetroRetail", "Bhaarats Retail"], "datasets": [{"label": "Revenue per Employee by Company (\u20b9 Cr/Emp)", "data": [1.2222, 0.4062, 0.3333, 0.3, 0.12, 0.0375], "backgroundColor": ["#0f766e", "#0284c7", "#f59e0b", "#6366f1", "#10b981", "#ec4899"]}]}}, {"question": "Which companies have the highest annual revenue?", "engine": "deterministic_fallback", "answer": "Highest revenue company is Apex FinTech at \u20b9220.00 Cr.", "plotly_json": {"data": [{"type": "bar", "x": ["Apex FinTech", "TechCorp India", "DataSystems", "Ganga Logistics", "MetroRetail", "Bhaarats Retail"], "y": [220.0, 150.0, 130.0, 90.0, 60.0, 45.0]}], "layout": {"title": "Top Companies by Annual Revenue (\u20b9 Cr)"}}, "chartjs_data": {"type": "bar", "title": "Top Companies by Annual Revenue (\u20b9 Cr)", "labels": ["Apex FinTech", "TechCorp India", "DataSystems", "Ganga Logistics", "MetroRetail", "Bhaarats Retail"], "datasets": [{"label": "Top Companies by Annual Revenue (\u20b9 Cr)", "data": [220.0, 150.0, 130.0, 90.0, 60.0, 45.0], "backgroundColor": ["#0f766e", "#0284c7", "#f59e0b", "#6366f1", "#10b981", "#ec4899"]}]}}];
+    const btnDiv = document.getElementById("buttons");
+    const ansEl = document.getElementById("answer");
+    let chartInstance = null;
+    function renderResult(idx) {
+      const item = results[idx];
+      ansEl.textContent = "Answer: " + item.answer;
+      const ctx = document.getElementById("ciaChart").getContext("2d");
+      if (chartInstance) chartInstance.destroy();
+      chartInstance = new Chart(ctx, {
+        type: item.chartjs_data.type,
+        data: {
+          labels: item.chartjs_data.labels,
+          datasets: item.chartjs_data.datasets
+        },
+        options: {
+          responsive: true,
+          plugins: {
+            title: { display: true, text: item.chartjs_data.title }
+          }
+        }
+      });
+    }
+    results.forEach((item, idx) => {
+      const b = document.createElement("button");
+      b.textContent = (idx + 1) + ". " + item.question;
+      b.onclick = () => renderResult(idx);
+      btnDiv.appendChild(b);
+    });
+    renderResult(0);
+  </script>
+</body>
+</html>
