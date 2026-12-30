@@ -1,0 +1,36 @@
+{
+  "params": {
+    "dataset_file": "cleaned_indian_business_dataset.csv",
+    "dataset_sha256_12": "3ae87cfedc07",
+    "outlier_clip_quantile": 0.9,
+    "min_employees": 1,
+    "revenue_cap_cr": 185.0
+  },
+  "tags": {
+    "project": "indian_business_dataset",
+    "internship": "cynaris_da_3m",
+    "week_day": "w9d1",
+    "top_sector": "Technology",
+    "top_state": "Karnataka"
+  },
+  "metrics": {
+    "row_count": 6.0,
+    "total_revenue_cr": 660.0,
+    "mean_revenue_cr": 110.0,
+    "median_revenue_cr": 110.0,
+    "mean_rev_per_employee_cr": 0.3708,
+    "null_cells_total": 0.0,
+    "top_sector_share_pct": 42.42424242424242
+  },
+  "sector_revenue_cr": {
+    "Technology": 280,
+    "Finance": 185,
+    "Retail": 105,
+    "Logistics": 90
+  },
+  "state_revenue_cr": {
+    "Karnataka": 465,
+    "Maharashtra": 105,
+    "Delhi": 90
+  }
+}
