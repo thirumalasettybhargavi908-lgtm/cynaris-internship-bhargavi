@@ -1,0 +1,27 @@
+{
+  "winner": "B_treatment",
+  "variants": [
+    {
+      "variant": "A_control",
+      "strategy": "sector_average_targeting",
+      "sample_size": 200,
+      "metrics": {
+        "conversion_rate": 0.11,
+        "error_rate": 0.0359,
+        "avg_revenue_cr": 117.74,
+        "z_score_vs_control": 0.0
+      }
+    },
+    {
+      "variant": "B_treatment",
+      "strategy": "efficiency_weighted_targeting",
+      "sample_size": 200,
+      "metrics": {
+        "conversion_rate": 0.175,
+        "error_rate": 0.0301,
+        "avg_revenue_cr": 120.29,
+        "z_score_vs_control": 1.8595
+      }
+    }
+  ]
+}
