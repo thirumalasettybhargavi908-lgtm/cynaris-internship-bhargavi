@@ -1,0 +1,23 @@
+{
+  "health": {
+    "status": "ok",
+    "active_sessions": 1,
+    "dataset": "cleaned_indian_business_dataset.csv"
+  },
+  "upload": {
+    "session_id": "eb9eaba0",
+    "rows": 6,
+    "columns": [
+      "company_name",
+      "sector",
+      "state",
+      "annual_revenue_in_cr",
+      "employees",
+      "rev_per_employee_cr"
+    ]
+  },
+  "analyze_engine": "deterministic_fallback",
+  "sql_rows": 4,
+  "sql_guard_blocked_drop": true,
+  "pptx_bytes": 35339
+}

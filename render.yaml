@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: cynaris-cia-analytics
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn Week8_project_task_day4:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GROQ_MODEL
+        value: llama-3.3-70b-versatile
