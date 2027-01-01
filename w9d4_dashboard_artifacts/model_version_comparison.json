@@ -1,0 +1,111 @@
+{
+  "model_name": "indian_business_revenue_analyst",
+  "tracking_uri": "sqlite:///mlflow.db",
+  "versions_compared": 10,
+  "recommended_champion": {
+    "source": "mlflow_runs",
+    "model_name": "ab_A_control",
+    "version": "-",
+    "run_id": "2ca4744725b44f52a5c2b7e36783fac7",
+    "aliases_or_stage": "false",
+    "alpha": "",
+    "mae_cr": 0.11,
+    "mae_cr_num": 0.11
+  },
+  "artifacts": {
+    "csv": "w9d4_dashboard_artifacts\\model_version_comparison.csv",
+    "chart": "w9d4_dashboard_artifacts\\w9d4_version_comparison.png"
+  },
+  "table": [
+    {
+      "source": "mlflow_runs",
+      "model_name": "ab_A_control",
+      "version": "-",
+      "run_id": "2ca4744725b44f52a5c2b7e36783fac7",
+      "aliases_or_stage": "false",
+      "alpha": "",
+      "mae_cr": 0.11
+    },
+    {
+      "source": "mlflow_runs",
+      "model_name": "ab_A_control",
+      "version": "-",
+      "run_id": "b9916dcf95bd468d9fa0c694dba4e7b8",
+      "aliases_or_stage": "false",
+      "alpha": "",
+      "mae_cr": 0.11
+    },
+    {
+      "source": "mlflow_runs",
+      "model_name": "ab_B_treatment",
+      "version": "-",
+      "run_id": "6e9aab4e228d480c9bf50a16836c07de",
+      "aliases_or_stage": "true",
+      "alpha": "",
+      "mae_cr": 0.175
+    },
+    {
+      "source": "mlflow_runs",
+      "model_name": "ab_B_treatment",
+      "version": "-",
+      "run_id": "39b0be26670b4e94a2e8e1b438f48803",
+      "aliases_or_stage": "true",
+      "alpha": "",
+      "mae_cr": 0.175
+    },
+    {
+      "source": "mlflow_runs",
+      "model_name": "ridge_analyst_v1",
+      "version": "-",
+      "run_id": "6d48b7389af64f1f8d344e4ba8e5ac45",
+      "aliases_or_stage": "run",
+      "alpha": "10.0",
+      "mae_cr": 115.8333
+    },
+    {
+      "source": "mlflow_runs",
+      "model_name": "ridge_analyst_v1",
+      "version": "-",
+      "run_id": "4e8af13c6ad7474682c80e094345eb0a",
+      "aliases_or_stage": "run",
+      "alpha": "10.0",
+      "mae_cr": 115.8333
+    },
+    {
+      "source": "mlflow_runs",
+      "model_name": "eda_q0.9",
+      "version": "-",
+      "run_id": "792057856fe9456ab0113f9536c142af",
+      "aliases_or_stage": "w9d1",
+      "alpha": "0.9",
+      "mae_cr": NaN
+    },
+    {
+      "source": "mlflow_runs",
+      "model_name": "eda_q1.0",
+      "version": "-",
+      "run_id": "f1f250807bd64a08a095b74d44638396",
+      "aliases_or_stage": "w9d1",
+      "alpha": "1.0",
+      "mae_cr": NaN
+    },
+    {
+      "source": "mlflow_runs",
+      "model_name": "eda_q0.9",
+      "version": "-",
+      "run_id": "0c71c6b901124eb58deaddc1cced1513",
+      "aliases_or_stage": "w9d1",
+      "alpha": "0.9",
+      "mae_cr": NaN
+    },
+    {
+      "source": "mlflow_runs",
+      "model_name": "eda_q1.0",
+      "version": "-",
+      "run_id": "37473869c4f0498996d6351af0960b09",
+      "aliases_or_stage": "w9d1",
+      "alpha": "1.0",
+      "mae_cr": NaN
+    }
+  ]
+}
