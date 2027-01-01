@@ -26,3 +26,8 @@ End-to-end exploratory data analysis, BI dashboarding, statistical probability a
 - **Production URL**: `https://<your-deployed-service>.onrender.com` (verify `/health`, `/docs`, `/cia/upload`, `/cia/analyze`, `/cia/sql-analyst`, and `/cia/export-pptx` return no 500s).
 - **3-Min Demo Video**: `https://www.loom.com/share/<your-demo-id>`.
 - **Known Limitations**: In-memory session store resets across restarts/workers; Groq summary uses deterministic fallback when unset/rate-limited; CSV upload checks extension and parseability rather than strict schema quotas.
+
+## Week 9 Capstone: Tracked DA Experiment Pipeline
+- **Pipeline Entrypoint**: `Week9_project_task_day5.py` & `w9d5_tracked_da_experiment_pipeline.ipynb`.
+- **Manifest**: `w9d5_pipeline_artifacts/w9d5_pipeline_manifest.json` chaining W9D1 EDA tracking, W9D2 Model Registry promotion, W9D3 A/B test runs, and W9D4 version comparison.
+- **Tracking Backend**: SQLite MLflow store (`sqlite:///mlflow.db`) with deterministic JSON fallbacks for offline verification.
